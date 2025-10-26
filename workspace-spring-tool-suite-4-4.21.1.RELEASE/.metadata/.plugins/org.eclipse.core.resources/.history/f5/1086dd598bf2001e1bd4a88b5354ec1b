@@ -1,0 +1,28 @@
+package com.queue;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.PriorityQueue;
+import java.util.Queue;
+
+public class FistProgramOfQueue {
+	public static void main(String[] args) {
+		
+     List<Integer> list = new ArrayList<>();
+     Queue<Integer> que = new PriorityQueue<>();
+     
+     que.add(4);
+     que.add(44);
+     que.add(24);
+     que.add(34);
+     que.add(54);
+     que.add(40);
+     
+     System.out.println(que);
+     while(!que.isEmpty()) {
+    	 System.out.println(que.poll());
+     }
+     
+	}
+
+}

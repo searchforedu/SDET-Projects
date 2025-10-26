@@ -1,0 +1,7 @@
+package com.queue;
+
+public interface Compable<T> {
+
+	int compareTo(Employee o);
+
+}

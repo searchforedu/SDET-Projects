@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-06-04T23:18:56 IST" name="Default suite" finished-at="2024-06-04T23:19:38 IST" duration-ms="42558">
+    <groups>
+      <group name="Functional">
+        <method signature="UsingGroupsPerformingTestNG.multipleradiobutton()[pri:3, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" name="multipleradiobutton" class="TestNGself.UsingGroupsPerformingTestNG"/>
+        <method signature="UsingGroupsPerformingTestNG.radiobutton()[pri:2, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" name="radiobutton" class="TestNGself.UsingGroupsPerformingTestNG"/>
+      </group> <!-- Functional -->
+      <group name="Regression">
+        <method signature="UsingGroupsPerformingTestNG.dropdown()[pri:5, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" name="dropdown" class="TestNGself.UsingGroupsPerformingTestNG"/>
+        <method signature="UsingGroupsPerformingTestNG.textbox()[pri:4, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" name="textbox" class="TestNGself.UsingGroupsPerformingTestNG"/>
+      </group> <!-- Regression -->
+      <group name="Smoke">
+        <method signature="UsingGroupsPerformingTestNG.checkbox()[pri:0, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" name="checkbox" class="TestNGself.UsingGroupsPerformingTestNG"/>
+        <method signature="UsingGroupsPerformingTestNG.multiplecheckbox()[pri:1, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" name="multiplecheckbox" class="TestNGself.UsingGroupsPerformingTestNG"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2024-06-04T23:18:56 IST" name="Default test" finished-at="2024-06-04T23:19:38 IST" duration-ms="42558">
+      <class name="TestNGself.UsingGroupsPerformingTestNG">
+        <test-method is-config="true" signature="setup()[pri:0, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" started-at="2024-06-04T23:18:56 IST" name="setup" finished-at="2024-06-04T23:19:13 IST" duration-ms="17606" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="checkbox()[pri:0, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" started-at="2024-06-04T23:19:13 IST" name="checkbox" finished-at="2024-06-04T23:19:17 IST" duration-ms="4104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkbox -->
+        <test-method signature="multiplecheckbox()[pri:1, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" started-at="2024-06-04T23:19:17 IST" name="multiplecheckbox" finished-at="2024-06-04T23:19:22 IST" duration-ms="4125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multiplecheckbox -->
+        <test-method signature="radiobutton()[pri:2, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" started-at="2024-06-04T23:19:22 IST" name="radiobutton" finished-at="2024-06-04T23:19:26 IST" duration-ms="4088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- radiobutton -->
+        <test-method signature="multipleradiobutton()[pri:3, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" started-at="2024-06-04T23:19:26 IST" name="multipleradiobutton" finished-at="2024-06-04T23:19:30 IST" duration-ms="4134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multipleradiobutton -->
+        <test-method signature="textbox()[pri:4, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" started-at="2024-06-04T23:19:30 IST" name="textbox" finished-at="2024-06-04T23:19:34 IST" duration-ms="4127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- textbox -->
+        <test-method signature="dropdown()[pri:5, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" started-at="2024-06-04T23:19:34 IST" name="dropdown" finished-at="2024-06-04T23:19:38 IST" duration-ms="4216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dropdown -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:TestNGself.UsingGroupsPerformingTestNG@54e1c68b]" started-at="2024-06-04T23:19:38 IST" name="teardown" finished-at="2024-06-04T23:19:38 IST" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- TestNGself.UsingGroupsPerformingTestNG -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

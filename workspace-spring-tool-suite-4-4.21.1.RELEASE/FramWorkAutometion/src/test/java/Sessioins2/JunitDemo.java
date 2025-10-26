@@ -1,0 +1,43 @@
+package Sessioins2;
+
+import org.junit.After;
+import org.junit.Before;
+import org.junit.Test;
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+import io.github.bonigarcia.wdm.WebDriverManager;
+
+public class JunitDemo {
+	
+	WebDriver driver;
+	@Before
+    public void setup() throws InterruptedException {
+    	
+    	WebDriverManager.chromedriver().setup();
+    	driver = new ChromeDriver();
+    	
+    	driver.manage().window().maximize();
+    	
+		driver.get("https://the-internet.herokuapp.com/login");
+		Thread.sleep(2000);
+   }
+	@Test
+	public void login() throws InterruptedException {
+		
+		driver.findElement(By.id("username")).sendKeys("Hariom@4123");
+		Thread.sleep(2000);
+		driver.findElement(By.id("password")).sendKeys("Hari1432@");
+		Thread.sleep(2000);
+		driver.findElement(By.className("fa-sign-in")).click();
+		Thread.sleep(2000);
+		
+	}
+	@After
+	public void teardown() {
+		driver.close();
+	}
+	
+	
+}

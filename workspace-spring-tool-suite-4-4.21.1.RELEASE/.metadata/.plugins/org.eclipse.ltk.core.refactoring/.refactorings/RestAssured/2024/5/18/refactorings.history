@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move package &apos;com.API_Hands_On&apos; to &apos;RestAssured/src/test/java/com.evaluation&apos;&#x0D;&#x0A;- Original project: &apos;RestAssured&apos;&#x0D;&#x0A;- Destination element: &apos;RestAssured/src/test/java/com.evaluation&apos;&#x0D;&#x0A;- Original element: &apos;RestAssured/src/main/java/com.API_Hands_On&apos;&#x0D;&#x0A;- Update references to refactored element" description="Move package" destination="/src\/test\/java=/optional=/true=/=/maven.pomderived=/true=/=/test=/true=/&lt;com.evaluation" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.API_Hands_On" flags="589830" fragments="1" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.movePackages" stamp="1714822301648" version="1.0"/>
+</session>

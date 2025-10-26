@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.myindiaproject_Amazon&apos; to &apos;com.myindiaproject_Amazon_Scenarios&apos;&#x0D;&#x0A;- Original project: &apos;MyIndiaa_Project&apos;&#x0D;&#x0A;- Original element: &apos;MyIndiaa_Project/src/test/java/com.myindiaproject_Amazon&apos;&#x0D;&#x0A;- Renamed element: &apos;MyIndiaa_Project/src/test/java/com.myindiaproject_Amazon_Scenarios&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.myindiaproject_Amazon&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src\/test\/java=/optional=/true=/=/maven.pomderived=/true=/=/test=/true=/&lt;com.myindiaproject_Amazon" name="com.myindiaproject_Amazon_Scenarios" qualified="false" references="true" stamp="1718729455468" textual="false" version="1.0"/>
+</session>

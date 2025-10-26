@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">&#x0A;<refactoring comment="Rename resource &apos;assignment13_07_Amazonindia&apos; to &apos;assignment13_07_jioMart&apos;" description="Rename resource &apos;assignment13_07_Amazonindia&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/assignment13_07_Amazonindia" name="assignment13_07_jioMart" stamp="1720870397595" updateReferences="true"/>&#x0A;<refactoring comment="Delete resource &apos;assignment13_07_jioMart&apos;" deleteContents="true" description="Delete resource &apos;assignment13_07_jioMart&apos;" element1="/assignment13_07_jioMart" flags="7" id="org.eclipse.ltk.core.refactoring.delete.resources" resources="1" stamp="1720870515540"/>
+</session>

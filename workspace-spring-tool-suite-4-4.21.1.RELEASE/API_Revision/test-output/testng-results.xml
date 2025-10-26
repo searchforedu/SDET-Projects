@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="7" total="8" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-07-02T12:59:56 IST" name="Default suite" finished-at="2024-07-02T12:59:58 IST" duration-ms="2775">
+    <groups>
+    </groups>
+    <test started-at="2024-07-02T12:59:56 IST" name="Default test" finished-at="2024-07-02T12:59:58 IST" duration-ms="2775">
+      <class name="com.live_evaluation.DUMMY_JSON_RECIPES">
+        <test-method signature="Get_all_recipes_by_meal()[pri:0, instance:com.live_evaluation.DUMMY_JSON_RECIPES@49049a04]" started-at="2024-07-02T12:59:56 IST" name="Get_all_recipes_by_meal" finished-at="2024-07-02T12:59:58 IST" duration-ms="2725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Get_all_recipes_by_meal -->
+      </class> <!-- com.live_evaluation.DUMMY_JSON_RECIPES -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

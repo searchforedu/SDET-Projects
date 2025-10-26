@@ -1,0 +1,42 @@
+package com.queue;
+
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+import java.util.PriorityQueue;
+import java.util.Queue;
+
+public class FistProgramOfQueue {
+	public static void main(String[] args) {
+		
+     List<Integer> list = new ArrayList<>();
+     NumCoparator nc = new NumCoparator();
+     Queue<Integer> que = new PriorityQueue<>(nc);
+     
+     que.add(4);
+     que.add(44);
+     que.add(24);
+     que.add(34);
+     que.add(54);
+     que.add(40);
+     
+     System.out.println(que);
+     while(!que.isEmpty()) {
+    	 System.out.println(que.poll());
+     }
+     
+	}
+
+}
+class NumCoparator implements Comparator<Integer>{
+
+	@Override
+	public int compare(Integer o1, Integer o2) {
+		if(o1 > o2) return -1;
+		else return 1;
+	}
+	
+}
+class Employee{
+	
+}

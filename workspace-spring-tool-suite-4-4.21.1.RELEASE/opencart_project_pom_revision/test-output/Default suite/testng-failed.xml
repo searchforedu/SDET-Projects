@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test name="Default test(failed)">
+    <classes>
+      <class name="com.opencart_secenarios.tests">
+        <methods>
+          <include name="test1"/>
+          <include name="Setup"/>
+          <include name="tearDown"/>
+          <include name="login_test"/>
+        </methods>
+      </class> <!-- com.opencart_secenarios.tests -->
+    </classes>
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

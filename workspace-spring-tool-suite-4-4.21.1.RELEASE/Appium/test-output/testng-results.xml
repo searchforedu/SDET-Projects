@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-06-29T10:30:00 IST" name="Default suite" finished-at="2024-06-29T10:30:48 IST" duration-ms="47397">
+    <groups>
+    </groups>
+    <test started-at="2024-06-29T10:30:00 IST" name="Default test" finished-at="2024-06-29T10:30:48 IST" duration-ms="47397">
+      <class name="com.webApps.WebApps">
+        <test-method is-config="true" signature="capabilties()[pri:0, instance:com.webApps.WebApps@429bffaa]" started-at="2024-06-29T10:30:00 IST" name="capabilties" finished-at="2024-06-29T10:30:43 IST" duration-ms="42528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- capabilties -->
+        <test-method signature="openBrowser()[pri:0, instance:com.webApps.WebApps@429bffaa]" started-at="2024-06-29T10:30:43 IST" name="openBrowser" finished-at="2024-06-29T10:30:48 IST" duration-ms="4819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+      </class> <!-- com.webApps.WebApps -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

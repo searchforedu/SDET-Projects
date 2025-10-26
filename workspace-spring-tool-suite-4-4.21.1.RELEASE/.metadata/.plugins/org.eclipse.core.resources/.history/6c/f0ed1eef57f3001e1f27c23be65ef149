@@ -1,0 +1,5 @@
+package com.day1_05042024;
+
+public interface firstInterface {
+
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="4" total="5" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-07-15T16:07:28 IST" name="Default suite" finished-at="2024-07-15T16:07:32 IST" duration-ms="3599">
+    <groups>
+    </groups>
+    <test started-at="2024-07-15T16:07:28 IST" name="Default test" finished-at="2024-07-15T16:07:32 IST" duration-ms="3599">
+      <class name="com.restAssured_Evaluation.Requests">
+        <test-method signature="delete_a_book_by_Id()[pri:0, instance:com.restAssured_Evaluation.Requests@3cebbb30]" started-at="2024-07-15T16:07:28 IST" name="delete_a_book_by_Id" finished-at="2024-07-15T16:07:32 IST" duration-ms="3521" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- delete_a_book_by_Id -->
+      </class> <!-- com.restAssured_Evaluation.Requests -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

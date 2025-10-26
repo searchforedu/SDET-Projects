@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\OrangeHRM_POM\src\test\java\com\testcases\TestCases.java"/>
+			<item value="D:\JAVA\src\com\constructor\DefaultConstructor.java"/>
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\RestAssured\src\test\java\com\API_Hands_On\API_Hands_On.java"/>
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\Appium\src\test\java\com\webApps\WebApps.java"/>
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\Appium"/>
+			<item value="D:\"/>
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\Appium\src\main\java\com\Frame"/>
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\PageObjectModelFramwork\pom.xml"/>
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\PageobjectModel"/>
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\TestReportByTestNG"/>
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\FramWorkAutometion"/>
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\FramWorkAutometion\src\test\java\TestNGself\ReportDemo.java"/>
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\Sessions"/>
+			<item value="C:\Users\kumar\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\sessions\pom.xml"/>
+			<item value="D:\javasdet\learningJava\PrimeOrNot.java"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="Chezuba_AssignmentHydrabad"/>
+			<item value="Chezuba_Assignment"/>
+			<item value="chezuba_assignment"/>
+			<item value="Alphbin_Project_Flipkart"/>
+			<item value="RestAssured_Posthook_Evaluation_15_07_2024"/>
+			<item value="Assignment_13_07_jioMart"/>
+			<item value="OrangeHRM_POM"/>
+			<item value="CucumberTestNG_LiveClass_Facebook_Login"/>
+			<item value="APIEvalution08_07_2024"/>
+			<item value="opencart_project_pom"/>
+			<item value="Opencart_Project_revision_class_By_Siva_Sir"/>
+			<item value="Appium_Framework_Project_Self"/>
+			<item value="AppiumWithRealDevice"/>
+			<item value="Appium_Framework_Project"/>
+			<item value="API_Revision_SimpleBookAPI"/>
+		</list>
+		<list key="name">
+		</list>
+		<list key="artifactId">
+			<item value="Chezuba_AssignmentHydrabad"/>
+			<item value="Chezuba_Assignment"/>
+			<item value="chezuba_assignment"/>
+			<item value="Alphbin_Project_Flipkart"/>
+			<item value="RestAssured_Posthook_Evaluation_15_07_2024"/>
+			<item value="Assignment_13_07_jioMart"/>
+			<item value="OrangeHRM_POM"/>
+			<item value="CucumberTestNG_LiveClass_Facebook_Login"/>
+			<item value="APIEvalution08_07_2024"/>
+			<item value="opencart_project_pom_revision"/>
+			<item value="Opencart_Project_revision_class_By_Siva_Sir"/>
+			<item value="Appium_Framework_Project_Self"/>
+			<item value="AppiumWithRealDevice"/>
+			<item value="Appium_Framework_Project"/>
+			<item value="API_Revision_SimpleBookAPI"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+		<list key="ciManagementUrl">
+		</list>
+		<list key="ciManagementSystem">
+		</list>
+		<list key="issueManagementSystem">
+		</list>
+		<list key="issueManagementUrl">
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="org.eclipse.m2e.core.ui.internal.dialogs.MavenRepositorySearchDialog">
+		<item key="width" value="480"/>
+		<item key="height" value="667"/>
+		<item key="x" value="720"/>
+		<item key="y" value="126"/>
+	</section>
+</section>
